@@ -7,12 +7,14 @@ class Calculator:
             "-": lambda a, b: a - b,
             "*": lambda a, b: a * b,
             "/": lambda a, b: a / b,
+            "%": lambda a, b: a % b, # Added modulo operator
         }
         self.precedence = {
             "+": 1,
             "-": 1,
             "*": 2,
             "/": 2,
+            "%": 2, # Added precedence for modulo operator
         }
 
     def evaluate(self, expression):
